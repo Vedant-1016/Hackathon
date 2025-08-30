@@ -1,6 +1,0 @@
-fastapi
-uvicorn[standard]
-pillow
-imagehash
-requests
-python-multipart
